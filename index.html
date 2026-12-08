@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Priyam Uttam — I take ideas from 0→1</title>
-<meta name="description" content="Priyam Uttam — Software engineer with product brain. Ships 0→1 products: Saath, Sandesh.AI, ScriptIQ and more.">
+<title>Priyam Uttam — Product, engineering and AI, from 0→1</title>
+<meta name="description" content="Priyam Uttam — Project Management Executive at Adda247 who also writes the code. Takes products from 0→1 across product, full-stack and GenAI: Saath, Sandesh.AI, ScriptIQ and more.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -133,6 +133,26 @@ h2{font-size:clamp(40px,6vw,84px);font-weight:800;letter-spacing:-.04em;line-hei
 .rc .k{font-family:var(--mono);font-size:11px;color:var(--ink4);margin-bottom:22px}
 @media (max-width:900px){.receipts{grid-template-columns:1fr 1fr}.rc:nth-child(2){border-right:0}.rc:nth-child(-n+2){border-bottom:1px solid var(--line)}}
 @media (max-width:520px){.receipts{grid-template-columns:1fr}.rc{border-right:0;border-bottom:1px solid var(--line)}}
+
+
+/* three hats */
+.hats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:64px}
+.hat{border:1px solid var(--line);border-radius:22px;padding:32px 28px;background:var(--bg);display:flex;flex-direction:column;position:relative;overflow:hidden;transition:border-color .3s,transform .5s var(--ease)}
+.hat:hover{border-color:rgba(200,240,49,.45);transform:translateY(-6px)}
+.hat::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--lime);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.hat:hover::before{transform:scaleX(1)}
+.hat .no{font-family:var(--mono);font-size:12px;color:var(--lime)}
+.hat h3{font-size:30px;font-weight:800;letter-spacing:-.03em;line-height:1.05;margin:16px 0 8px}
+.hat .line1{font-family:var(--serif);font-style:italic;font-size:21px;color:#d9d8cf;line-height:1.2;margin-bottom:22px}
+.hat ul{list-style:none;display:grid;gap:12px;margin-bottom:26px}
+.hat li{padding-left:22px;position:relative;color:var(--ink2);font-size:15px}
+.hat li::before{content:"→";position:absolute;left:0;color:var(--lime);font-family:var(--mono);font-size:13px;top:2px}
+.hat li b{color:var(--ink);font-weight:500}
+.hat .proof{margin-top:auto;padding-top:18px;border-top:1px solid var(--line);font-family:var(--mono);font-size:12px;color:var(--ink3)}
+.hat .proof b{color:var(--ink);font-weight:400}
+.venn{margin-top:28px;text-align:center;font-family:var(--mono);font-size:13px;color:var(--ink3)}
+.venn b{color:var(--lime);font-weight:500}
+@media (max-width:960px){.hats{grid-template-columns:1fr}}
 
 /* launches */
 .flag{margin-top:72px;border:1px solid var(--line2);border-radius:28px;padding:44px;display:grid;grid-template-columns:1fr 1.05fr;gap:48px;background:linear-gradient(180deg,#141411,var(--bg));position:relative;overflow:hidden}
@@ -454,13 +474,14 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   <div class="wrap">
     <a href="#top"><span class="dot"></span>priyam.uttam</a>
     <div class="links">
+      <a href="#fit">fit</a>
       <a href="#launches">launches</a>
       <a href="#process">process</a>
       <a href="#log">log</a>
       <a href="#stack">stack</a>
       <a href="#about">about</a>
     </div>
-    <a class="pill mag" href="#contact">open to roles ↗</a>
+    <a class="pill mag" href="#contact">open to PM · SDE · AI roles ↗</a>
   </div>
 </nav>
 
@@ -474,7 +495,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
         <span class="line"><span>from <span class="zero lime">0→1</span>.</span></span>
         <span class="line"><span class="ser">then I ship them.</span></span>
       </h1>
-      <p class="lede">Software engineer by title, product manager by bad habit. I write the code <b>and</b> I keep asking who it's for, and whether anyone will actually use it. Right now: <b>SDE-1 at Adda247</b>, building GenAI tools that save <b class="lime">₹1.1 Cr+ a year</b>.</p>
+      <p class="lede"><b>Project Management Executive</b> at Adda247 who never stopped writing code. I figure out what's worth building, then build it myself, AI included. The GenAI tools I've shipped there save <b class="lime">₹1.1 Cr+ a year</b>.</p>
       <div class="cta">
         <a class="btn mag" href="#launches">See the launches <span class="arr">→</span></a>
         <a class="pill mag" href="resume.pdf" target="_blank">resume.pdf</a>
@@ -510,8 +531,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <!-- RECEIPTS -->
 <section class="sec" id="receipts">
   <div class="wrap">
-    <div class="eyebrow rv">receipts, not adjectives</div>
-    <h2 class="rv">I don't do "passionate". <span class="ser">I do numbers.</span></h2>
+    <div class="eyebrow rv">impact so far</div>
+    <h2 class="rv">Real work. <span class="ser">Real results.</span></h2>
     <div class="receipts rv">
       <div class="rc"><div class="k">// genai platforms</div><div class="n"><span class="cnt" data-to="1.1" data-dec="1">0</span><small>Cr+</small></div><p>Rupees saved every year by Sandesh.AI + ScriptIQ</p></div>
       <div class="rc"><div class="k">// ai review desk</div><div class="n">~<span class="cnt" data-to="80">0</span><small>%</small></div><p>Less time spent reviewing coding submissions</p></div>
@@ -521,19 +542,67 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   </div>
 </section>
 
+<!-- FIT -->
+<section class="sec" id="fit" style="padding-top:40px">
+  <div class="wrap">
+    <div class="eyebrow rv">what I bring</div>
+    <h2 class="rv">Product. Engineering. AI. <span class="ser lime">I do all three.</span></h2>
+    <p class="sub rv">Most teams need three people for this. I plan the product, build it and add the AI myself, so nothing gets lost between teams.</p>
+    <div class="hats">
+      <article class="hat rv">
+        <span class="no">hat.01</span>
+        <h3>Product &amp; Project Management</h3>
+        <p class="line1">I make sure we build the right thing.</p>
+        <ul>
+          <li>Turn messy business asks into <b>scoped, shippable plans</b> with a clear definition of done.</li>
+          <li>Keep <b>content, operations and engineering</b> moving together from kickoff to launch.</li>
+          <li>Judge work by outcomes: <b>₹1.1 Cr+ saved a year</b>, <b>95%+</b> manual effort removed.</li>
+          <li>Ship v1, learn from real use, ship a better v2.</li>
+        </ul>
+        <div class="proof">proof → <b>Sandesh.AI · ScriptIQ · Saath v1 → v2</b></div>
+      </article>
+      <article class="hat rv">
+        <span class="no">hat.02</span>
+        <h3>Software Engineering</h3>
+        <p class="line1">I build it to work, and to last.</p>
+        <ul>
+          <li>Full stack, front to back: <b>React, Node, Express, MongoDB, React Native</b>.</li>
+          <li>Real-time systems: <b>Socket.IO, WebRTC voice, geospatial route matching</b>.</li>
+          <li>Production habits: auth, validation, rate limits, integration tests and signed releases.</li>
+          <li>Strong CS basics: DSA, system design, OOP, DBMS.</li>
+        </ul>
+        <div class="proof">proof → <b>Saath web + native Android, live</b></div>
+      </article>
+      <article class="hat rv">
+        <span class="no">hat.03</span>
+        <h3>AI Engineering</h3>
+        <p class="line1">I use AI where it saves real time and money.</p>
+        <ul>
+          <li>Design <b>multi-step prompt pipelines</b> with structured outputs.</li>
+          <li>Pick models per task across <b>Gemini and OpenRouter</b>, trading off quality, latency and cost.</li>
+          <li>Use LLMs as judges: <b>rubric-based code review</b> that cut review time ~80%.</li>
+          <li>Turn LLM output into real products people use every day, not just demos.</li>
+        </ul>
+        <div class="proof">proof → <b>AI Review Desk · AI Website Builder</b></div>
+      </article>
+    </div>
+    <p class="venn rv">product sense <b>+</b> engineering <b>+</b> AI = <b>faster launches, better products</b></p>
+  </div>
+</section>
+
 <!-- LAUNCHES -->
 <section class="sec" id="launches" style="padding-top:40px">
   <div class="wrap">
-    <div class="eyebrow rv">the launches</div>
-    <h2 class="rv">Things I took from <span class="ser lime">"what if…"</span> to <span class="ser">"it's live"</span>.</h2>
-    <p class="sub rv">Every card follows the same rule: what's broken, the bet, what I built, and what happened next.</p>
+    <div class="eyebrow rv">what I've built</div>
+    <h2 class="rv">Ideas I turned into <span class="ser lime">real products.</span></h2>
+    <p class="sub rv">Each one starts with a real problem and ends with a real result.</p>
 
     <!-- SAATH -->
     <article class="flag rv">
       <div>
         <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="tag"><span class="dot" style="margin:0"></span>LIVE · saath.sbs</span><span class="tag grey">launch_01 / solo founder mode</span></div>
         <h3>Saath</h3>
-        <p class="quote">"Your commute is the most wasted networking hour of your day."</p>
+        <p class="quote">Share the ride to work. Meet great people on the way.</p>
         <div class="pbb">
           <div><span>problem</span><span>Office commuters in Delhi NCR pay for <b>expensive cabs</b> while cars on the same road run with <b>empty seats</b>. Meanwhile the people around you work at companies you'd love to know about.</span></div>
           <div><span>bet</span><span>Ride-sharing <b>plus</b> professional networking. Share the ride, split the fare, meet someone who works nearby.</span></div>
@@ -569,7 +638,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
         <div class="glow"></div>
         <div class="top"><span class="tag">IN PRODUCTION · Adda247</span><span class="idx">launch_02</span></div>
         <h4>AI Review Desk</h4>
-        <p class="quote">"Five reviewers, five different scores. Let's fix that."</p>
+        <p class="quote">Faster, fairer code reviews.</p>
         <div class="pbb">
           <div><span>problem</span><span>Reviewing coding submissions by hand was <b>slow and inconsistent</b> from one reviewer to the next.</span></div>
           <div><span>build</span><span>An <b>Electron desktop app</b> that scores submissions and technical assessments with LLMs, using rubrics.</span></div>
@@ -595,7 +664,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
         <div class="glow"></div>
         <div class="top"><span class="tag">IN PRODUCTION · Adda247</span><span class="idx">launch_03</span></div>
         <h4>Sandesh.AI</h4>
-        <p class="quote">"What if the marketing team never waited on a banner again?"</p>
+        <p class="quote">Marketing banners in minutes, not days.</p>
         <div class="pbb">
           <div><span>problem</span><span>Marketing copy and banner creatives were made <b>by hand</b>, one at a time.</span></div>
           <div><span>build</span><span>A GenAI platform that writes the copy <b>and</b> generates the banner creatives, end to end.</span></div>
@@ -620,7 +689,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
         <div class="glow"></div>
         <div class="top"><span class="tag">IN PRODUCTION · Learnr</span><span class="idx">launch_04</span></div>
         <h4>ScriptIQ</h4>
-        <p class="quote">"Short-form edu videos, minus the blank page."</p>
+        <p class="quote">Video scripts, written in seconds.</p>
         <div class="pbb">
           <div><span>problem</span><span>Every short educational video started with someone <b>writing a script from scratch</b>.</span></div>
           <div><span>build</span><span>Multi-step prompt pipelines with structured outputs that write full scripts. The <b>model is picked per task</b> to balance quality, latency and cost.</span></div>
@@ -647,7 +716,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
         <div class="glow"></div>
         <div class="top"><a class="tag mag" href="https://ai-website-builder-frontend-six.vercel.app/" target="_blank"><span class="dot" style="margin:0"></span>LIVE DEMO ↗</a><span class="idx">launch_05</span></div>
         <h4>AI Website Builder</h4>
-        <p class="quote">"Type a sentence. Get a website. Edit it in the browser."</p>
+        <p class="quote">Describe a website. Get a working one.</p>
         <div class="pbb">
           <div><span>bet</span><span>Generate code you can <b>run and edit</b> right away, not just text you copy and paste.</span></div>
           <div><span>build</span><span>Gemini plans the project structure first, then writes it. It runs <b>in the browser</b> with WebContainer and a Monaco editor, so there's nothing to install.</span></div>
@@ -679,7 +748,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
         <div class="glow"></div>
         <div class="top"><span class="tag grey">SIDE PROJECT · Feb 2026</span><span class="idx">launch_06</span></div>
         <h4>CloudWatch</h4>
-        <p class="quote">"Creators should make things, not write listings."</p>
+        <p class="quote">Sell digital products. Let AI write the listing.</p>
         <div class="pbb">
           <div><span>bet</span><span>A digital-product marketplace where <b>AI does the boring half</b>: listings, competitor research, pricing and SEO.</span></div>
           <div><span>build</span><span>Next.js + TypeScript with role-based auth. Gemini, Firecrawl and SerpAPI do the research and writing, Razorpay handles payments, Cloudinary stores media and StackBlitz runs live previews.</span></div>
@@ -712,7 +781,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
         <div class="glow"></div>
         <div class="top"><span class="tag grey">SIDE PROJECT · 2025</span><span class="idx">launch_07</span></div>
         <h4>Collab Whiteboard</h4>
-        <p class="quote">"If it lags, it isn't collaboration."</p>
+        <p class="quote">Draw together, in real time.</p>
         <div class="pbb">
           <div><span>bet</span><span>Shared thinking only works when <b>every stroke shows up instantly</b> for everyone.</span></div>
           <div><span>build</span><span>MERN + Socket.IO. Drawing events are synced over WebSockets so everyone in the room sees the same canvas, live.</span></div>
@@ -754,24 +823,24 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <!-- PROCESS -->
 <section class="sec" id="process">
   <div class="wrap">
-    <div class="eyebrow rv">how I ship</div>
-    <h2 class="rv">Code is the easy part. <span class="ser">Knowing what to build is the job.</span></h2>
+    <div class="eyebrow rv">how I work</div>
+    <h2 class="rv">Build the right thing. <span class="ser">Then build it right.</span></h2>
     <div class="proc" id="proc">
       <div class="rail"><i id="railfill"></i></div>
       <div class="steps">
-        <div class="step"><div class="b">01</div><h6>Idea</h6><p>Start from an annoying, real problem. Usually my own, like my commute.</p><div class="q">// who hurts, and how much?</div></div>
-        <div class="step"><div class="b">02</div><h6>Spec</h6><p>Cut it down to the smallest thing that proves the bet. Write down what "done" means.</p><div class="q">// what can we NOT build?</div></div>
-        <div class="step"><div class="b">03</div><h6>Build</h6><p>Full stack, front to back. Boring, reliable tech, with tests where it matters.</p><div class="q">// make it work, then fast</div></div>
-        <div class="step"><div class="b">04</div><h6>Ship</h6><p>Put it in front of real people. Live URLs beat Figma files.</p><div class="q">// git push && pray (kidding)</div></div>
-        <div class="step"><div class="b">05</div><h6>Iterate</h6><p>Watch how people actually use it. Rewrite whatever isn't good enough, like web-view → native.</p><div class="q">// v2 &gt; v1, always</div></div>
+        <div class="step"><div class="b">01</div><h6>Idea</h6><p>Start with a real problem that real people have.</p><div class="q">// who needs this?</div></div>
+        <div class="step"><div class="b">02</div><h6>Spec</h6><p>Cut it down to the smallest version that proves the idea. Define what "done" means.</p><div class="q">// what's the smallest version?</div></div>
+        <div class="step"><div class="b">03</div><h6>Build</h6><p>Full stack, front to back. Reliable tech, tested where it matters.</p><div class="q">// make it work, then make it fast</div></div>
+        <div class="step"><div class="b">04</div><h6>Ship</h6><p>Put it in front of real users, fast.</p><div class="q">// real users, real feedback</div></div>
+        <div class="step"><div class="b">05</div><h6>Iterate</h6><p>Watch how people use it and improve what isn't working.</p><div class="q">// v2 &gt; v1, always</div></div>
       </div>
     </div>
 
     <div class="rules">
-      <div class="rule rv"><span class="no">rule.01</span><h6>Talk to ops before opening the IDE.</h6><p>My best builds came from sitting with content, ops and marketing teams first. The requirements are in the complaints.</p></div>
-      <div class="rule rv"><span class="no">rule.02</span><h6>Pick the model per task, not per hype cycle.</h6><p>Quality × latency × cost. Gemini for one step, OpenRouter for another, with structured outputs throughout.</p></div>
-      <div class="rule rv"><span class="no">rule.03</span><h6>Metrics or it didn't happen.</h6><p>"Saves ₹60L a year" beats "leveraged cutting-edge AI" every single time.</p></div>
-      <div class="rule rv"><span class="no">rule.04</span><h6>Privacy is a feature.</h6><p>Saath riders talk over WebRTC without ever sharing a phone number. Trust is what makes the product work.</p></div>
+      <div class="rule rv"><span class="no">rule.01</span><h6>Talk to users first.</h6><p>My best products started by listening to content, ops and marketing teams. Their problems are the real requirements.</p></div>
+      <div class="rule rv"><span class="no">rule.02</span><h6>Use the right AI for each job.</h6><p>I pick models by quality, speed and cost, not by hype. Gemini for one step, OpenRouter for another.</p></div>
+      <div class="rule rv"><span class="no">rule.03</span><h6>Measure everything.</h6><p>"Saves ₹60L a year" says more than any buzzword.</p></div>
+      <div class="rule rv"><span class="no">rule.04</span><h6>Build trust in.</h6><p>Saath riders can call each other without sharing phone numbers. People use products they trust.</p></div>
     </div>
   </div>
 </section>
@@ -780,7 +849,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <section class="sec" id="log" style="padding-top:40px">
   <div class="wrap">
     <div class="eyebrow rv">experience</div>
-    <h2 class="rv">$ git log <span class="ser">--career</span></h2>
+    <h2 class="rv">My journey <span class="ser">so far.</span></h2>
     <div class="log rv">
       <div class="bar"><i></i><i></i><i></i><span>~/priyam — zsh</span></div>
       <div class="commit">
@@ -788,14 +857,14 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
         <div>
           <div class="hash">commit a247f1c <em>(HEAD -&gt; main)</em></div>
           <div class="meta">Jul 2025 → present · Bengaluru · Adda247</div>
-          <h5>Software Development Engineer I</h5>
+          <h5>Project Management Executive</h5>
           <ul>
-            <li>Built the <b>AI Review Desk</b> in Electron, which scores coding submissions with LLMs. <b>~80% less review time.</b></li>
-            <li>Built <b>Sandesh.AI</b> (₹50L+/yr saved) and <b>ScriptIQ</b> (₹60L+/yr saved), GenAI platforms that replaced manual creative work.</li>
-            <li>Designed multi-step prompt pipelines with structured outputs across Gemini and OpenRouter.</li>
-            <li>Shipped internal apps for ERP, attendance, auth and incident reporting (React, Node, Express, MongoDB).</li>
+            <li>Own GenAI products from <b>business requirement to rollout</b>, working across content, operations and engineering teams.</li>
+            <li>Shipped <b>Sandesh.AI</b> (₹50L+/yr saved) and <b>ScriptIQ</b> (₹60L+/yr saved), replacing manual creative workflows end to end.</li>
+            <li>Built the <b>AI Review Desk</b> (Electron + LLMs) for coding assessments. <b>~80% less review time</b>, consistent scores across reviewers.</li>
+            <li>Design multi-step prompt pipelines with structured outputs, choosing models on <b>quality × latency × cost</b>.</li>
+            <li>Delivered internal apps for ERP, attendance, auth and incident reporting (React, Node, Express, MongoDB).</li>
             <li>Automated bulk learner onboarding with Google Apps Script. <b>95%+ less manual effort.</b></li>
-            <li>Built tooling for coding assessments: question validation, rubric-based evaluation and submission checks.</li>
           </ul>
         </div>
       </div>
@@ -829,8 +898,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <!-- STACK -->
 <section class="sec" id="stack" style="padding-top:40px">
   <div class="wrap">
-    <div class="eyebrow rv">toolbox</div>
-    <h2 class="rv">The stack <span class="ser">(hover to poke it)</span></h2>
+    <div class="eyebrow rv">tools</div>
+    <h2 class="rv">What I <span class="ser">build with.</span></h2>
     <div class="stack">
       <div class="srow rv"><h6>// frontend</h6><div class="t"><span>React</span><span>Next.js</span><span>Vite</span><span>TanStack Query</span><span>React Router</span><span>Tailwind</span><span>MapLibre</span><span>Monaco</span></div></div>
       <div class="srow rv"><h6>// mobile</h6><div class="t"><span>React Native</span><span>Expo</span><span>Expo Router</span><span>Capacitor</span><span>FCM</span><span>Android / Gradle</span></div></div>
@@ -846,20 +915,20 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <!-- ABOUT -->
 <section class="sec" id="about" style="padding-top:40px">
   <div class="wrap">
-    <div class="eyebrow rv">the human</div>
-    <h2 class="rv">Hi, I'm Priyam. <span class="ser">Nice to ship you.</span></h2>
+    <div class="eyebrow rv">about me</div>
+    <h2 class="rv">Hi, I'm Priyam. <span class="ser">Nice to meet you.</span></h2>
     <div class="about">
       <div class="pics rv">
         <figure class="pol"><div class="img" data-img="photos/candid-1.jpg" data-label="photos/candid-1.jpg"></div><figcaption>first-try build ✌︎</figcaption></figure>
         <figure class="pol"><div class="img" data-img="photos/candid-2.jpg" data-label="photos/candid-2.jpg"></div><figcaption>chai break. obviously.</figcaption></figure>
       </div>
       <div class="rv">
-        <p>I'm a software engineer in <b>Bengaluru</b> who can't build something without asking <b>"but why would anyone use this?"</b> first.</p>
-        <p>At work I turn slow, manual workflows into GenAI tools that save real money. After hours I built <b>Saath</b>, a live ride-sharing and networking app, completely on my own, from the route-matching algorithm to the signed Android release.</p>
-        <p>I'm happiest in the messy part where nobody has written a spec yet.</p>
+        <p>I'm a <b>Project Management Executive</b> in Bengaluru with an engineer's toolkit. I can write the plan, the code and the prompt, so ideas don't get lost between teams.</p>
+        <p>At work I turn slow, manual workflows into GenAI products that save real money. After hours I built <b>Saath</b>, a live ride-sharing and networking app, completely on my own: the product idea, the route-matching algorithm and the signed Android release.</p>
+        <p>I'm happiest in the messy part where nobody has written a spec yet. <b>Then I write it, and build it.</b></p>
         <div class="facts">
           <span class="pill">📍 Bengaluru</span>
-          <span class="pill">🛠 1.5 yrs in production</span>
+          <span class="pill">🛠 1.5 yrs shipping in production</span>
           <span class="pill">🚗 built my own commute app</span>
           <span class="pill">☕ fueled by chai</span>
         </div>
@@ -872,9 +941,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <section class="contact" id="contact">
   <div class="wrap">
     <figure class="pol"><div class="img" data-img="photos/me-2.jpg" data-label="photos/me-2.jpg"></div><figcaption>sleeves up. let's go.</figcaption></figure>
-    <div class="eyebrow rv" style="justify-content:center">next launch</div>
-    <div class="huge rv">Let's ship<br><span class="ser">something.</span></div>
-    <p class="sub rv">Got a 0→1 problem, a messy workflow, or a role where engineers are expected to think like PMs? I'm in.</p>
+    <div class="eyebrow rv" style="justify-content:center">let's talk</div>
+    <div class="huge rv">Let's build<br><span class="ser">something.</span></div>
+    <p class="sub rv">Hiring for product, engineering or AI? I can help with all three. Let's talk.</p>
     <a class="mail rv mag" href="mailto:priyamuttam9@gmail.com" id="mail">priyamuttam9@gmail.com</a>
     <div class="socials rv">
       <a class="pill mag" href="https://github.com/PriyamUttam-Dev" target="_blank">GitHub ↗</a>
@@ -888,7 +957,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <footer>
   <div class="wrap">
     <span>© 2026 Priyam Uttam · hand-coded, zero frameworks</span>
-    <span>v1.0.0 · <span class="lime">shipped</span>, obviously</span>
+    <span>v1.1 · <span class="lime">live</span></span>
   </div>
 </footer>
 
@@ -918,7 +987,7 @@ else {
 /* typed prompt */
 function typePrompt(){
   const el = document.getElementById('typed');
-  const cmds = ['$ priyam --ship ./idea.txt', '$ priyam --ask "who is this for?"', '$ priyam --deploy --prod', '$ priyam --iterate v2'];
+  const cmds = ['$ priyam --scope --build --ship', '$ priyam --ask "who is this for?"', '$ priyam --pick-model "cheapest that works"', '$ priyam --deploy --prod', '$ priyam --iterate v2'];
   if (reduce) { el.textContent = cmds[0]; return; }
   let c = 0, i = 0, del = false;
   (function tick(){
