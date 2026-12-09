@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%23141414%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-family=%27Arial%27 font-size=%2716%27 font-weight=%27700%27 fill=%27%23ededed%27 text-anchor=%27middle%27%3EP%3C/text%3E%3C/svg%3E">
+<title>Resume | Priyam Uttam</title>
+<meta name="description" content="Resume of Priyam Uttam: Project Management Executive at Adda247. Product, engineering and GenAI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#141414;--card:#1a1a1a;--card2:#202020;--line:#262626;--line2:#333;
+  --t1:#ededed;--t2:#a1a1a1;--t3:#6e6e6e;
+  --hl-blue:rgba(86,156,214,.28);--hl-amber:rgba(214,160,60,.3);--hl-rose:rgba(214,86,110,.28);--hl-green:rgba(96,180,120,.26);
+  --accent:#ff5a4e;
+  --sans:'Inter',system-ui,sans-serif;--mono:'Geist Mono',ui-monospace,monospace;
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+[data-theme="light"]{
+  --bg:#fafaf9;--card:#ffffff;--card2:#f4f4f3;--line:#e9e9e7;--line2:#dcdcd9;
+  --t1:#171717;--t2:#5f5f5f;--t3:#9a9a9a;
+  --hl-blue:rgba(86,156,214,.22);--hl-amber:rgba(214,160,60,.26);--hl-rose:rgba(214,86,110,.2);--hl-green:rgba(96,180,120,.22);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--t1);font-family:var(--sans);font-size:14px;line-height:1.6;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
+a{color:inherit;text-decoration:none}
+.page{width:min(720px,100% - 40px);margin:0 auto;padding:56px 0 80px}
+
+/* bar */
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:56px}
+.back{font-size:13px;color:var(--t2);transition:color .2s}
+.back:hover{color:var(--t1)}
+.acts{display:flex;align-items:center;gap:8px}
+.btn{all:unset;cursor:pointer;font-family:var(--mono);font-size:11.5px;color:var(--t1);border:1px solid var(--line2);border-radius:99px;padding:5px 12px;transition:border-color .2s,background .2s}
+.btn:hover{border-color:var(--t3);background:var(--card2)}
+.theme{display:flex;gap:2px;border:1px solid var(--line2);border-radius:99px;padding:3px}
+.theme button{all:unset;cursor:pointer;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;color:var(--t3);transition:background .2s,color .2s}
+.theme button[aria-checked="true"]{background:var(--card2);color:var(--t1)}
+.theme svg{width:13px;height:13px}
+
+/* head */
+.head{display:grid;grid-template-columns:56px 1fr;gap:16px;align-items:center}
+.avatar{width:56px;height:56px;border-radius:14px;overflow:hidden;background:var(--card2)}
+.avatar img{width:100%;height:100%;object-fit:cover;object-position:56% 26%;transform:scale(1.9);transform-origin:56% 24%}
+.head h1{font-size:14px;font-weight:500}
+.head p{color:var(--t2)}
+.contact{margin-top:18px;display:flex;flex-wrap:wrap;gap:6px 16px;font-family:var(--mono);font-size:11.5px;color:var(--t2)}
+.contact a{border-bottom:1px solid var(--line2);transition:color .2s,border-color .2s}
+.contact a:hover{color:var(--t1);border-color:var(--t1)}
+.summary{margin-top:22px;color:var(--t2);line-height:1.75;max-width:600px}
+mark{color:var(--t1);padding:1px 3px;border-radius:3px;background:none}
+mark.b{background:var(--hl-blue)}mark.a{background:var(--hl-amber)}mark.r{background:var(--hl-rose)}mark.g{background:var(--hl-green)}
+
+/* numbers strip */
+.nums{margin-top:26px;display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden}
+.nums div{padding:14px;border-right:1px solid var(--line)}
+.nums div:last-child{border-right:0}
+.nums b{display:block;font-size:20px;font-weight:500;letter-spacing:-.02em}
+.nums span{font-size:12px;color:var(--t3)}
+
+/* sections */
+.sec{margin-top:56px}
+.sh{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px;padding-bottom:10px;border-bottom:1px dashed var(--line2)}
+.sh h2{font-size:14px;font-weight:500}
+.sh .k{font-family:var(--mono);font-size:11px;color:var(--t3);letter-spacing:.06em}
+
+.item{display:grid;grid-template-columns:128px 1fr;gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:0}
+.when{font-family:var(--mono);font-size:11.5px;color:var(--t3);padding-top:2px;line-height:1.5}
+.when i{display:block;font-style:normal;margin-top:2px}
+.what h3{font-size:14px;font-weight:500;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.what h3 a{font-family:var(--mono);font-size:11px;font-weight:400;color:var(--t2);border-bottom:1px solid var(--line2)}
+.what h3 a:hover{color:var(--t1)}
+.what .org{color:var(--t2);font-size:13px}
+.what ul{list-style:none;margin-top:8px;display:grid;gap:6px}
+.what li{position:relative;padding-left:16px;color:var(--t2);font-size:13px;line-height:1.6}
+.what li::before{content:"–";position:absolute;left:0;color:var(--t3)}
+.what li b{color:var(--t1);font-weight:500}
+.stack{margin-top:8px;display:flex;flex-wrap:wrap;gap:4px}
+.stack span{font-family:var(--mono);font-size:10px;color:var(--t3);border:1px solid var(--line2);padding:1px 6px;border-radius:4px}
+
+/* skills */
+.sk{display:grid;gap:10px}
+.sk .g{display:grid;grid-template-columns:128px 1fr;gap:18px;align-items:baseline}
+.sk .g > span{font-family:var(--mono);font-size:11px;color:var(--t3);text-transform:uppercase;letter-spacing:.04em}
+.sk .g div{display:flex;flex-wrap:wrap;gap:4px}
+.sk .g div span{font-size:12px;color:var(--t1);background:var(--card2);border:1px solid var(--line);padding:2px 8px;border-radius:6px}
+
+footer{margin-top:56px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--t2)}
+footer a:hover{color:var(--t1)}
+footer .c{font-family:var(--mono);font-size:11px;color:var(--t3)}
+
+.in{opacity:0;transform:translateY(8px);animation:up .7s var(--ease) forwards}
+@keyframes up{to{opacity:1;transform:none}}
+.d1{animation-delay:.06s}.d2{animation-delay:.12s}.d3{animation-delay:.18s}.d4{animation-delay:.24s}
+.rv{opacity:0;transform:translateY(12px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.rv.seen{opacity:1;transform:none}
+
+@media (max-width:640px){
+  .page{padding-top:32px}
+  .item,.sk .g{grid-template-columns:1fr;gap:4px}
+  .nums b{font-size:17px}
+  .sh .k{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.in,.rv{opacity:1;transform:none}}
+
+/* print = a clean one-page-ish PDF */
+@media print{
+  @page{size:A4;margin:12mm 14mm}
+  :root,[data-theme]{--bg:#fff;--card:#fff;--card2:#f4f4f3;--line:#e5e5e5;--line2:#d4d4d4;--t1:#111;--t2:#444;--t3:#777;
+    --hl-blue:transparent;--hl-amber:transparent;--hl-rose:transparent;--hl-green:transparent}
+  body{font-size:10.5px;line-height:1.45}
+  .page{width:auto;padding:0}
+  .bar,footer .c,.sh .k{display:none}
+  .in,.rv{opacity:1!important;transform:none!important;animation:none!important}
+  mark{font-weight:600;padding:0}
+  .summary{margin-top:10px;max-width:none}
+  .nums{margin-top:10px}.nums div{padding:6px 10px}.nums b{font-size:14px}
+  .sec{margin-top:16px}.sh{margin-bottom:4px;padding-bottom:4px}
+  .item{padding:6px 0;grid-template-columns:100px 1fr;break-inside:avoid}
+  .what ul{margin-top:3px;gap:2px}.what li{font-size:10px}
+  .stack{display:none}
+  .sk{gap:3px}.sk .g{grid-template-columns:100px 1fr}.sk .g div span{font-size:9.5px;padding:0 5px}
+  .contact a{border:0}
+  footer{margin-top:14px}
+}
+</style>
+</head>
+<body>
+<main class="page">
+
+  <div class="bar in">
+    <a class="back" href="../">← Portfolio</a>
+    <div class="acts">
+      <button class="btn" id="dl" type="button">Download PDF ↓</button>
+      <div class="theme" role="radiogroup" aria-label="Theme">
+        <button role="radio" aria-checked="false" aria-label="Light" data-t="light"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+        <button role="radio" aria-checked="true" aria-label="Dark" data-t="dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="head in d1">
+      <div class="avatar"><img src="../photos/me.jpg" alt="Priyam Uttam"></div>
+      <div>
+        <h1>Priyam Uttam</h1>
+        <p>Project Management Executive · Product, engineering and GenAI</p>
+      </div>
+    </div>
+    <div class="contact in d2">
+      <span>Bengaluru, India</span>
+      <a href="mailto:priyamuttam9@gmail.com">priyamuttam9@gmail.com</a>
+      <a href="https://www.linkedin.com/in/priyam-uttam-935722267/" target="_blank">LinkedIn</a>
+      <a href="https://github.com/PriyamUttam-Dev" target="_blank">GitHub</a>
+      <a href="https://leetcode.com/u/PriyamUttamDev/" target="_blank">LeetCode</a>
+      <a href="https://saath.sbs" target="_blank">saath.sbs</a>
+    </div>
+    <p class="summary in d3">1.5 years taking products from requirement to rollout at <mark class="b">Adda247</mark>, and writing the code myself. My GenAI tools there save <mark class="g">₹1.1 Cr+ a year</mark>, and the AI reviewer I built cut code review time by <mark class="r">~80%</mark>. On my own I designed, built and launched <mark class="a">Saath</mark>, a live ride-sharing and networking platform with a web app and a native Android app.</p>
+    <div class="nums in d4">
+      <div><b data-n="1.1" data-p="₹" data-s=" Cr+">₹1.1 Cr+</b><span>saved a year</span></div>
+      <div><b data-n="80" data-p="~" data-s="%">~80%</b><span>less review time</span></div>
+      <div><b data-n="95" data-s="%+">95%+</b><span>less manual work</span></div>
+    </div>
+  </header>
+
+  <section class="sec rv">
+    <div class="sh"><h2>Experience</h2><span class="k">EXPERIENCE [E]</span></div>
+
+    <div class="item">
+      <div class="when">Jul 2025 → now<i>Bengaluru</i></div>
+      <div class="what">
+        <h3>Project Management Executive</h3>
+        <div class="org">Adda247</div>
+        <ul>
+          <li>Built an <b>Electron desktop AI review system</b> that scores coding submissions and assessments with LLMs. Cut review time by <b>~80%</b> and made scores consistent across reviewers.</li>
+          <li>Built <b>Sandesh.AI</b>, a GenAI platform that writes marketing copy and generates banner creatives end to end. Saves <b>₹50L+ a year</b>.</li>
+          <li>Built <b>ScriptIQ</b> for Learnr, which writes full scripts for short educational videos. Saves <b>₹60L+ a year</b>.</li>
+          <li>Designed <b>multi-step prompt pipelines</b> across Gemini and OpenRouter models, picking a model per task to balance quality, speed and cost.</li>
+          <li>Built internal apps for <b>ERP, attendance, auth and incident reporting</b> with React, Node, Express and MongoDB.</li>
+          <li>Automated learner onboarding with <b>Google Apps Script</b>, straight from uploaded Excel sheets. <b>95%+</b> less manual effort.</li>
+          <li>Worked with content, operations and engineering teams to turn business needs into scope, then into shipped software.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="when">May → Jul 2024<i>Remote</i></div>
+      <div class="what">
+        <h3>Full Stack Developer Intern</h3>
+        <div class="org">Design O Mark</div>
+        <ul>
+          <li>Built responsive <b>MERN</b> apps, startup MVPs and portfolio sites with reusable React components.</li>
+          <li>Built a <b>college ERP</b> with JWT auth, student management, admin workflows and REST APIs.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec rv">
+    <div class="sh"><h2>Projects</h2><span class="k">PROJECTS [P]</span></div>
+
+    <div class="item">
+      <div class="when">Live<i>Web</i></div>
+      <div class="what">
+        <h3>Saath · Ride sharing &amp; professional network <a href="https://saath.sbs" target="_blank">saath.sbs ↗</a></h3>
+        <ul>
+          <li>Designed, built and deployed a platform where office commuters in Delhi NCR <b>share rides</b> and <b>network</b> with people from nearby companies.</li>
+          <li>Route matching finds rides passing within <b>1 km</b> of both pickup and drop, with up to 3 stops, one-time or weekly rides and per-km pricing.</li>
+          <li>Real-time with Socket.IO: live locations on a MapLibre map, group chat per ride and notifications. <b>WebRTC voice calls</b> so users never share numbers.</li>
+          <li>Shared cab pooling with fare comparison across Uber, Rapido and Ola, automatic fare splitting, and <b>UPI payments</b> with refunds and disputes.</li>
+          <li>Email OTP + JWT, Zod validation, Helmet, rate limiting, an admin dashboard and integration tests.</li>
+        </ul>
+        <div class="stack"><span>React</span><span>Vite</span><span>Node</span><span>Express</span><span>MongoDB</span><span>Socket.IO</span><span>WebRTC</span><span>MapLibre</span></div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="when">Live<i>Android</i></div>
+      <div class="what">
+        <h3>Saath · Native Android app <a href="https://github.com/PriyamUttam-Dev/saath/releases" target="_blank">Download APK ↗</a></h3>
+        <ul>
+          <li>A fully native <b>React Native</b> app on the live Saath API, with secure token storage. Replaced an earlier web-view shell.</li>
+          <li>Native maps, live location, real-time chat and <b>push notifications</b> even when the app is closed, plus ride reminders 5 minutes before departure.</li>
+          <li>Release pipeline: signed APKs for Android 7+, published to GitHub Releases with one command.</li>
+        </ul>
+        <div class="stack"><span>React Native</span><span>Expo</span><span>Expo Router</span><span>TanStack Query</span><span>FCM</span></div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="when">Live demo</div>
+      <div class="what">
+        <h3>AI Website Builder <a href="https://ai-website-builder-frontend-six.vercel.app/" target="_blank">Live demo ↗</a></h3>
+        <ul>
+          <li>Turns a plain-English prompt into a complete, runnable website. The model plans the files first, then writes them.</li>
+          <li>Runs the code <b>in the browser</b> with WebContainer and Monaco, so you edit and preview with no setup.</li>
+        </ul>
+        <div class="stack"><span>React</span><span>Express</span><span>WebContainer</span><span>Monaco</span><span>Gemini</span></div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="when">Feb 2026</div>
+      <div class="what">
+        <h3>CloudWatch · AI digital marketplace</h3>
+        <ul>
+          <li>Creators list and sell digital products, with role-based auth, discovery and sales tracking.</li>
+          <li>AI-written listings, competitor research and pricing insights using Gemini, Firecrawl and SerpAPI, plus Razorpay payments.</li>
+        </ul>
+        <div class="stack"><span>Next.js</span><span>TypeScript</span><span>Node</span><span>MongoDB</span></div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="when">2025</div>
+      <div class="what">
+        <h3>Collaborative Whiteboard</h3>
+        <ul><li>A shared canvas where every stroke shows up for everyone instantly, over WebSockets.</li></ul>
+        <div class="stack"><span>MERN</span><span>Socket.IO</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec rv">
+    <div class="sh"><h2>Skills</h2><span class="k">SKILLS [S]</span></div>
+    <div class="sk">
+      <div class="g"><span>Product</span><div><span>Scoping</span><span>Requirements</span><span>Stakeholders</span><span>Rollouts</span><span>Metrics</span></div></div>
+      <div class="g"><span>Languages</span><div><span>Java</span><span>JavaScript</span><span>TypeScript</span><span>SQL</span><span>HTML</span><span>CSS</span></div></div>
+      <div class="g"><span>Frontend</span><div><span>React</span><span>Next.js</span><span>Vite</span><span>TanStack Query</span><span>Tailwind</span><span>MapLibre</span><span>Monaco</span></div></div>
+      <div class="g"><span>Mobile</span><div><span>React Native</span><span>Expo</span><span>Capacitor</span><span>FCM</span><span>Android releases</span></div></div>
+      <div class="g"><span>Backend</span><div><span>Node</span><span>Express</span><span>REST</span><span>Socket.IO</span><span>WebRTC</span><span>JWT</span><span>Zod</span><span>Electron</span></div></div>
+      <div class="g"><span>Data</span><div><span>MongoDB</span><span>Mongoose</span><span>Atlas</span><span>Geospatial queries</span></div></div>
+      <div class="g"><span>AI</span><div><span>Gemini</span><span>OpenRouter</span><span>Prompt engineering</span><span>Multi-model orchestration</span></div></div>
+      <div class="g"><span>Core CS</span><div><span>DSA</span><span>OOP</span><span>DBMS</span><span>OS</span><span>Networks</span><span>System design</span></div></div>
+      <div class="g"><span>Tools</span><div><span>Git</span><span>GitHub</span><span>Render</span><span>Postman</span><span>Selenium</span><span>Apps Script</span></div></div>
+    </div>
+  </section>
+
+  <section class="sec rv">
+    <div class="sh"><h2>Education</h2><span class="k">EDUCATION [D]</span></div>
+    <div class="item">
+      <div class="when">2022 → 2026<i>Meerut</i></div>
+      <div class="what">
+        <h3>B.Tech, Computer Science and Engineering</h3>
+        <div class="org">IIMT University</div>
+        <ul><li>DSA, OOP, DBMS, Operating Systems, Computer Networks, Software Engineering.</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="mailto:priyamuttam9@gmail.com">priyamuttam9@gmail.com</a>
+    <span class="c">Updated Dec 2026</span>
+  </footer>
+</main>
+
+<script>
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const root = document.documentElement, btns = document.querySelectorAll('.theme button');
+const setTheme = t => { root.dataset.theme = t; btns.forEach(b => b.setAttribute('aria-checked', b.dataset.t === t)); try{localStorage.theme = t}catch{} };
+try{ if (localStorage.theme) setTheme(localStorage.theme); }catch{}
+btns.forEach(b => b.addEventListener('click', () => setTheme(b.dataset.t)));
+
+document.getElementById('dl').addEventListener('click', () => {
+  document.querySelectorAll('.rv').forEach(e => e.classList.add('seen'));
+  window.print();
+});
+
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('seen'); io.unobserve(e.target); } }), {threshold:.08});
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
+
+/* count up; printing always shows final values */
+const finals=[...document.querySelectorAll('.nums b')].map(b=>[b,b.textContent]);
+let printing=false;
+addEventListener('beforeprint',()=>{printing=true;finals.forEach(([b,t])=>b.textContent=t)});
+if (!reduce) document.querySelectorAll('.nums b').forEach(b => {
+  const n = parseFloat(b.dataset.n), p = b.dataset.p || '', s = b.dataset.s || '', dec = n % 1 ? 1 : 0, t0 = performance.now() + 300;
+  const tick = t => { const k = Math.min(1, Math.max(0, (t - t0) / 1100)), e = 1 - Math.pow(1 - k, 3);
+    if (printing) return; b.textContent = k < 1 ? p + (n * e).toFixed(dec) + s : finals.find(f=>f[0]===b)[1]; if (printing) return; if (k < 1) requestAnimationFrame(tick); };
+  requestAnimationFrame(tick);
+});
+
+/* keys */
+addEventListener('keydown', e => {
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  const map = {E:0,P:1,S:2,D:3}, i = map[e.key.toUpperCase()]; if (i === undefined) return;
+  document.querySelectorAll('.sec')[i].scrollIntoView({behavior: reduce ? 'auto' : 'smooth'});
+});
+</script>
+</body>
+</html>
