@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%23141414%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-family=%27Arial%27 font-size=%2716%27 font-weight=%27700%27 fill=%27%23ededed%27 text-anchor=%27middle%27%3EP%3C/text%3E%3C/svg%3E">
 <title>Resume | Priyam Uttam</title>
-<meta name="description" content="Resume of Priyam Uttam: Project Management Executive at Adda247. Product, engineering and GenAI.">
+<meta name="description" content="Resume of Priyam Uttam: software developer. Full-stack (React, Node, MongoDB), React Native and LLM tools.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -129,9 +129,24 @@ footer .c{font-family:var(--mono);font-size:11px;color:var(--t3)}
 }
 @media print{.sw2{display:none!important}}
 @media (max-width:520px){.sw2{display:none}}
+
+/* top bar */
+.nb{position:fixed;top:0;left:0;right:0;z-index:50;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s,background .3s}
+.nb.sc{border-bottom-color:var(--line)}
+.nb .w{width:min(720px,100% - 40px);margin:0 auto;height:56px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.nb .nm{font-size:14px;font-weight:500;color:var(--t1);white-space:nowrap}
+.nb .nm span{color:var(--t3);font-weight:400}
+.nb nav{display:flex;gap:4px}
+.nb nav a{font-size:13px;color:var(--t2);padding:5px 10px;border-radius:8px;transition:color .2s,background .2s}
+.nb nav a:hover{color:var(--t1);background:var(--card2)}
+.nb nav a.on{color:var(--t1);background:var(--card2)}
+.sec,footer{scroll-margin-top:72px}
+@media (max-width:520px){.nb .nm span{display:none}.nb nav a{padding:5px 7px;font-size:12.5px}.nb .w{width:calc(100% - 28px)}}
+@media print{.nb{display:none!important}}
 </style>
 </head>
 <body>
+<header class="nb" id="nb"><div class="w"><a class="nm" href="../">Priyam Uttam <span>· Software Developer</span></a><nav aria-label="Main"><a href="../#P" data-k="work">Work</a><a href="../about/" data-k="about">About</a><a href="../resume/" class="on" aria-current="page" data-k="resume">Resume</a><a href="../#contact" data-k="contact">Contact</a></nav></div></header>
 <main class="page">
 
   <div class="bar in">
@@ -151,7 +166,7 @@ footer .c{font-family:var(--mono);font-size:11px;color:var(--t3)}
       <div class="avatar"><img src="../photos/me.jpg" alt="Priyam Uttam"></div>
       <div>
         <h1>Priyam Uttam</h1>
-        <p>Project Management Executive · Product, engineering and GenAI</p>
+        <p>Software Developer · Full-stack, React Native and GenAI</p>
       </div>
     </div>
     <div class="contact in d2">
@@ -162,11 +177,11 @@ footer .c{font-family:var(--mono);font-size:11px;color:var(--t3)}
       <a href="https://leetcode.com/u/PriyamUttamDev/" target="_blank">LeetCode</a>
       <a href="https://saath.sbs" target="_blank">saath.sbs</a>
     </div>
-    <p class="summary in d3">1.5 years taking products from requirement to rollout at <mark class="b">Adda247</mark>, and writing the code myself. My GenAI tools there save <mark class="g">₹1.1 Cr+ a year</mark>, and the AI reviewer I built cut code review time by <mark class="r">~80%</mark>. On my own I designed, built and launched <mark class="a">Saath</mark>, a live ride-sharing and networking platform with a web app and a native Android app.</p>
+    <p class="summary in d3">Software developer with 1.5 years building production software: full-stack web apps, a native Android app and LLM-powered tools. At <mark class="b">Adda247</mark> I'm a Software Developer 1 building GenAI tools and internal apps, including an LLM code-review system that cut review time by <mark class="r">~80%</mark> and two GenAI pipelines that save ₹1.1 Cr+ a year. On my own I designed, built and launched <mark class="a">Saath</mark>, a live ride-sharing and networking platform with a React web app and a React Native Android app.</p>
     <div class="nums in d4">
-      <div><b data-n="1.1" data-p="₹" data-s=" Cr+">₹1.1 Cr+</b><span>saved a year</span></div>
-      <div><b data-n="80" data-p="~" data-s="%">~80%</b><span>less review time</span></div>
-      <div><b data-n="95" data-s="%+">95%+</b><span>less manual work</span></div>
+      <div><b data-n="1.5" data-s=" yrs">1.5 yrs</b><span>building production software</span></div>
+      <div><b data-n="7">7</b><span>products shipped</span></div>
+      <div><b data-n="80" data-p="~" data-s="%">~80%</b><span>less code review time</span></div>
     </div>
   </header>
 
@@ -176,16 +191,15 @@ footer .c{font-family:var(--mono);font-size:11px;color:var(--t3)}
     <div class="item">
       <div class="when">Jul 2025 → now<i>Bengaluru</i></div>
       <div class="what">
-        <h3>Project Management Executive</h3>
+        <h3>Software Developer 1</h3>
         <div class="org">Adda247</div>
         <ul>
-          <li>Built an <b>Electron desktop AI review system</b> that scores coding submissions and assessments with LLMs. Cut review time by <b>~80%</b> and made scores consistent across reviewers.</li>
-          <li>Built <b>Sandesh.AI</b>, a GenAI platform that writes marketing copy and generates banner creatives end to end. Saves <b>₹50L+ a year</b>.</li>
-          <li>Built <b>ScriptIQ</b> for Learnr, which writes full scripts for short educational videos. Saves <b>₹60L+ a year</b>.</li>
-          <li>Designed <b>multi-step prompt pipelines</b> across Gemini and OpenRouter models, picking a model per task to balance quality, speed and cost.</li>
+          <li>Built an <b>Electron desktop app</b> that scores coding submissions with LLMs against rubrics, with input validation and structured output. Cut review time by <b>~80%</b> and made scores consistent across reviewers.</li>
+          <li>Designed <b>multi-step LLM pipelines</b> with structured outputs across Gemini and OpenRouter, routing each step to the model that best balances quality, latency and cost.</li>
+          <li>Built <b>Sandesh.AI</b>, a GenAI pipeline that turns a brief into marketing copy and banner creatives end to end (saves ₹50L+ a year).</li>
+          <li>Built <b>ScriptIQ</b> for Learnr, a pipeline that plans and writes scripts for short educational videos (saves ₹60L+ a year).</li>
           <li>Built internal apps for <b>ERP, attendance, auth and incident reporting</b> with React, Node, Express and MongoDB.</li>
-          <li>Automated learner onboarding with <b>Google Apps Script</b>, straight from uploaded Excel sheets. <b>95%+</b> less manual effort.</li>
-          <li>Worked with content, operations and engineering teams to turn business needs into scope, then into shipped software.</li>
+          <li>Automated learner onboarding with <b>Google Apps Script</b>, straight from uploaded Excel sheets (95%+ less manual effort).</li>
         </ul>
       </div>
     </div>
@@ -271,8 +285,7 @@ footer .c{font-family:var(--mono);font-size:11px;color:var(--t3)}
   <section class="sec rv">
     <div class="sh"><h2>Skills</h2><span class="k">SKILLS [S]</span></div>
     <div class="sk">
-      <div class="g"><span>Product</span><div><span>Scoping</span><span>Requirements</span><span>Stakeholders</span><span>Rollouts</span><span>Metrics</span></div></div>
-      <div class="g"><span>Languages</span><div><span>Java</span><span>JavaScript</span><span>TypeScript</span><span>SQL</span><span>HTML</span><span>CSS</span></div></div>
+            <div class="g"><span>Languages</span><div><span>Java</span><span>JavaScript</span><span>TypeScript</span><span>SQL</span><span>HTML</span><span>CSS</span></div></div>
       <div class="g"><span>Frontend</span><div><span>React</span><span>Next.js</span><span>Vite</span><span>TanStack Query</span><span>Tailwind</span><span>MapLibre</span><span>Monaco</span></div></div>
       <div class="g"><span>Mobile</span><div><span>React Native</span><span>Expo</span><span>Capacitor</span><span>FCM</span><span>Android releases</span></div></div>
       <div class="g"><span>Backend</span><div><span>Node</span><span>Express</span><span>REST</span><span>Socket.IO</span><span>WebRTC</span><span>JWT</span><span>Zod</span><span>Electron</span></div></div>
@@ -335,5 +348,23 @@ addEventListener('keydown', e => {
 });
 </script>
 <script src="../switch.js"></script>
+<script>
+/* top bar: border on scroll; on the homepage, highlight the section in view */
+(() => {
+  const nb = document.getElementById('nb'), links = nb.querySelectorAll('nav a');
+  const onScroll = () => nb.classList.toggle('sc', scrollY > 8);
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  const work = document.getElementById('P'), off = document.getElementById('M'), contact = document.getElementById('contact');
+  if (!work || !off || !contact) return;
+  const set = k => links.forEach(a => a.classList.toggle('on', a.dataset.k === k));
+  const spy = () => {
+    const y = scrollY + innerHeight * .35;
+    if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) set('contact');
+    else if (y >= work.offsetTop && y < off.offsetTop) set('work');
+    else set('');
+  };
+  addEventListener('scroll', spy, {passive:true}); spy();
+})();
+</script>
 </body>
 </html>

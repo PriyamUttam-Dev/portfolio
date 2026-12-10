@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%23232220%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-family=%27Arial%27 font-size=%2716%27 font-weight=%27700%27 fill=%27%23f4efe4%27 text-anchor=%27middle%27%3EP%3C/text%3E%3C/svg%3E">
 <title>Priyam Uttam's Notebook</title>
-<meta name="description" content="Priyam Uttam: builder who thinks like a PM. Flip through the notebook: Saath, GenAI tools at Adda247 and more.">
+<meta name="description" content="Priyam Uttam: software developer: full-stack, Android and LLM tools. Flip through the notebook: Saath, LLM tools at Adda247 and more.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
@@ -40,10 +40,10 @@ img{display:block}
 /* stage */
 .stage{position:fixed;inset:64px 0 70px}
 .scaler{position:absolute;left:50%;top:50%;transform-origin:center center}
-.book{position:relative;width:1040px;height:600px;perspective:2600px;transition:transform .9s var(--ease)}
+.book{position:relative;width:1040px;height:600px;perspective:2600px;transform:translateX(0);will-change:transform;transition:transform .7s cubic-bezier(.3,.1,.2,1)}
 .book.shift-l{transform:translateX(-260px)}
 .book.shift-r{transform:translateX(260px)}
-.shadow{position:absolute;left:4%;right:4%;bottom:-34px;height:40px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.18),transparent);filter:blur(6px);transition:left .9s var(--ease),right .9s var(--ease)}
+.shadow{position:absolute;left:4%;right:4%;bottom:-34px;height:40px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.18),transparent);filter:blur(6px);transition:left .7s cubic-bezier(.3,.1,.2,1),right .7s cubic-bezier(.3,.1,.2,1)}
 .book.shift-l .shadow{left:52%}.book.shift-r .shadow{right:52%}
 .slot{position:absolute;top:0;width:520px;height:600px}
 .slot.L{left:0}.slot.R{left:520px}
@@ -271,7 +271,7 @@ body.cs-on .arrow,body.cs-on .dots{visibility:hidden}
 </head>
 <body>
 <header class="top">
-  <div class="brand"><b>priyam uttam</b><span class="pill"><i></i>Open to PM · SDE · AI roles</span></div>
+  <div class="brand"><b>priyam uttam</b><span class="pill"><i></i>Open to SDE · full-stack roles</span></div>
   <nav><button data-go="2">Work</button><button data-go="6">Play</button><a href="resume/">Resume</a><a class="swr" data-switch="reading" href="../">Reading<span class="lg"> version</span> →</a></nav>
 </header>
 
@@ -313,13 +313,13 @@ cover: () => `
 <div class="pg cover">
   <div class="spine">${[60,140,220,300,380,460,540].map(t=>`<i style="top:${t}px"></i>`).join('')}</div>
   <div class="sticky pop" style="--r:-3deg;left:66px;top:70px;width:210px;height:170px;background:#f7f0a6"><span class="tape" style="left:60px;top:-12px;transform:rotate(4deg)"></span><span class="serif" style="font-size:27px;line-height:1.05;color:#262522">I take ideas from 0→1, then I ship them.</span></div>
-  <div class="pop dl1" style="--r:4deg;position:absolute;left:214px;top:56px;background:#b9c9f0;color:#1d2a5a;padding:8px 12px;font-family:var(--hand);font-size:19px;box-shadow:0 6px 12px rgba(0,0,0,.2)">PM × SDE × AI</div>
+  <div class="pop dl1" style="--r:4deg;position:absolute;left:214px;top:56px;background:#b9c9f0;color:#1d2a5a;padding:8px 12px;font-family:var(--hand);font-size:19px;box-shadow:0 6px 12px rgba(0,0,0,.2)">full-stack × GenAI</div>
   <div class="sticker pop dl2" style="--r:-8deg;left:296px;top:150px;width:96px;height:96px;background:#ffe7a3;color:#262522;font-size:12px">chai<br>powered</div>
   <div class="sticker pop dl3" style="--r:10deg;left:410px;top:40px;width:78px;height:78px;background:#ff5a4e;color:#fff;font-size:24px;font-family:var(--hand)">GG</div>
   <div class="pop dl2" style="--r:-4deg;position:absolute;left:80px;top:270px;width:86px;height:104px;background:#fff;padding:5px;box-shadow:0 6px 12px rgba(0,0,0,.25)"><div style="height:100%;border:2px dashed #c8b98f;display:grid;place-items:center;text-align:center;font-family:var(--mono);font-size:9px;color:#6b6556;background:linear-gradient(#cfe0f0,#f3e3c8)">BENGALURU<br>560 001</div></div>
   <div class="pop dl3" style="--r:2deg;position:absolute;left:200px;top:262px;width:250px;background:#d7b8f0;padding:14px 14px 16px;box-shadow:0 10px 20px rgba(0,0,0,.25);color:#2a1f3a">
     <div style="font-size:14px;margin-bottom:8px">what I bring:</div>
-    ${['0→1 products, end to end','GenAI tools that save real money','Scope it, build it, ship it','Business asks → working software'].map(s=>`<div style="background:rgba(255,255,255,.55);border-radius:99px;padding:3px 10px;font-size:11px;margin-top:5px">${s}</div>`).join('')}
+    ${['Full-stack: React, Node, MongoDB','Native Android with React Native','LLM pipelines in production','Electron desktop apps'].map(s=>`<div style="background:rgba(255,255,255,.55);border-radius:99px;padding:3px 10px;font-size:11px;margin-top:5px">${s}</div>`).join('')}
   </div>
   <div class="badge pop dl4" style="left:404px;top:150px"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#f4efe4"/><defs><path id="c" d="M50,50 m-36,0 a36,36 0 1,1 72,0 a36,36 0 1,1 -72,0"/></defs><text font-family="Geist Mono" font-size="9.6" letter-spacing="1.6" fill="#262522"><textPath href="#c">YEARS IN PRODUCTION • YEARS IN PRODUCTION •</textPath></text></svg><b>1.5</b></div>
   <div class="shiplog pop dl4"><div class="h"><span>ship log</span><span>7 shipped so far</span></div><div class="row">
@@ -335,7 +335,7 @@ id: () => `
     <div class="org"><i></i>Adda247</div>
     <div class="ph"><img src="${P}me.jpg" alt="Priyam Uttam"></div>
     <h3>Priyam<br>Uttam</h3>
-    <span class="role">Project Management Executive</span>
+    <span class="role">Software Developer 1</span>
     <div class="bar"></div>
   </div>
   <div class="abs hand" style="left:62px;top:520px;font-size:21px;color:var(--green)">Hi! Glad you opened the book.</div>
@@ -348,12 +348,12 @@ about: () => `
   <div class="klabel" style="left:0;right:0;top:86px;text-align:center">ABOUT ME</div>
   <div class="abs serif" style="left:0;right:0;top:140px;text-align:center;font-size:42px;line-height:1">I'm a <span style="position:relative;display:inline-block">builder<svg class="circle-draw" viewBox="0 0 170 70" style="position:absolute;left:-22px;top:-12px;width:170px;height:70px;overflow:visible"><path d="M90 6 C30 2, 2 20, 10 40 C18 62, 120 66, 154 44 C176 28, 150 6, 84 8" fill="none" stroke="#2f5d45" stroke-width="2.2" stroke-linecap="round"/></svg></span>.</div>
   <div class="abs hand pop dl3" style="left:352px;top:116px;font-size:19px;color:var(--green);transform:rotate(-8deg)">the kind who ships</div>
-  <p class="abs" style="left:70px;right:70px;top:206px;text-align:center;font-size:14px;line-height:1.6;color:var(--ink2)">I figure out what's worth building, then I build it myself. Usually with GenAI, always with a number to prove it worked.</p>
+  <p class="abs" style="left:70px;right:70px;top:206px;text-align:center;font-size:14px;line-height:1.6;color:var(--ink2)">I write the code, from the database to the UI. Usually with GenAI, always with a number to prove it worked.</p>
   <div class="path">
     <div>Code<i>(born debugger)</i></div><span class="ar">→</span>
-    <div>Product<i>(is it worth building?)</i></div><span class="ar">→</span>
+    <div>Systems<i>(will it scale?)</i></div><span class="ar">→</span>
     <div>GenAI<i>(what can it do now?)</i></div><span class="ar">→</span>
-    <div>Founder?<i>(someday, 2–3 times)</i></div>
+    <div>Ship<i>(then make it faster)</i></div>
   </div>
   <p class="abs" style="left:0;right:0;top:420px;text-align:center;font-size:14px">Want proof? <button data-go="2" style="all:unset;cursor:pointer;font-weight:600;border-bottom:2px solid var(--ink)">Turn the page.</button></p>
 </div>`,
@@ -447,18 +447,18 @@ addaL: () => `
   <div class="abs serif" style="left:44px;top:40px;font-size:44px;line-height:1">Adda247</div>
   <button class="bmk" data-case="review-desk" style="right:14px" aria-label="Read case study"><span>READ CASE STUDY ↗</span></button>
   <div class="rolebox" style="left:44px;top:110px;width:172px;color:#1d2a5a">
-    <span class="k">ROLE</span>Project Management Executive
+    <span class="k">ROLE</span>Software Developer 1
     <span class="k">TIMELINE</span>July 2025 → now
-    <span class="k">WHAT I DO</span><ul><li>Scope GenAI products</li><li>Pick the right model per job</li><li>Build and ship them</li><li>Work with content, ops and eng</li></ul>
+    <span class="k">WHAT I DO</span><ul><li>Build LLM tools end to end</li><li>Design multi-model pipelines</li><li>Ship internal apps in React + Node</li><li>Automate workflows with Apps Script</li></ul>
   </div>
   <div class="card" style="left:236px;top:118px;width:254px;height:300px;display:grid;place-items:center;text-align:center;padding:22px">
-    <div><div class="serif" style="font-size:40px;line-height:1.02;color:#1f1e1b">₹1.1 Cr a year,<br><span style="color:#3355cc;font-style:italic">back in the budget.</span></div>
-    <div class="mono" style="font-size:10.5px;color:#8b877d;margin-top:14px;letter-spacing:.06em">FROM THE GENAI TOOLS I SHIPPED</div></div>
+    <div><div class="serif" style="font-size:40px;line-height:1.02;color:#1f1e1b">LLM tools,<br><span style="color:#3355cc;font-style:italic">shipped to production.</span></div>
+    <div class="mono" style="font-size:10.5px;color:#8b877d;margin-top:14px;letter-spacing:.06em">ELECTRON · REACT · NODE · GEMINI</div></div>
   </div>
   <div class="klabel" style="left:44px;top:450px">KEY IMPACT</div>
   <div class="impact" style="left:44px;right:30px;top:472px">
     <div class="pop dl1" data-case="review-desk"><b>AI Review Desk</b><br>~80% less review time<em>CASE STUDY ↗</em></div>
-    <div class="pop dl2" data-case="sandesh"><b>Sandesh.AI</b><br>₹50L+ saved a year<em>CASE STUDY ↗</em></div>
+    <div class="pop dl2" data-case="sandesh"><b>Sandesh.AI</b><br>LLM pipeline · ₹50L+/yr saved<em>CASE STUDY ↗</em></div>
   </div>
 </div>`,
 
@@ -470,8 +470,8 @@ addaR: () => `
     <div><span style="color:#8b877d">–</span>&nbsp; ERP, attendance and incident tools</div><div><span style="color:#8b877d">–</span>&nbsp; Auth for internal apps</div><div><span style="color:#8b877d">–</span>&nbsp; Learner onboarding bot from Excel</div>
   </div>
   <div class="impact" style="left:30px;right:44px;top:300px">
-    <div class="pop dl2" style="flex:1" data-case="scriptiq"><b>ScriptIQ</b><br>₹60L+ saved a year<em>CASE STUDY ↗</em></div>
-    <div class="pop dl3" style="flex:1"><b>Onboarding bot</b><br>95%+ less manual work</div>
+    <div class="pop dl2" style="flex:1" data-case="scriptiq"><b>ScriptIQ</b><br>Multi-model · ₹60L+/yr saved<em>CASE STUDY ↗</em></div>
+    <div class="pop dl3" style="flex:1"><b>Onboarding bot</b><br>Apps Script · 95%+ less manual work</div>
   </div>
   <div class="pol pop dl4" style="--r:-4deg;left:60px;top:380px;width:150px;height:170px"><img src="${P}me-2.jpg" alt="" style="object-position:62% 35%"><span class="cap">sleeves up</span></div>
   <div class="abs hand" style="left:250px;top:440px;width:220px;font-size:20px;color:#1d2a5a;transform:rotate(-3deg)">less manual work for everyone, including me →</div>
@@ -577,7 +577,7 @@ saath: {
   kicker: 'Personal product · 0→1', title: 'Saath',
   line: 'Ride-sharing and professional networking for office commuters in Delhi NCR. Live on the web and as a native Android app.',
   links: [['saath.sbs', 'https://saath.sbs'], ['Download APK', 'https://github.com/PriyamUttam-Dev/saath/releases']],
-  meta: [['MY ROLE', 'Solo: product, design, engineering and launch'], ['PLATFORM', 'Web + native Android'], ['STATUS', 'Live in production'], ['STACK', 'React, Node, MongoDB, Socket.IO, WebRTC, MapLibre']],
+  meta: [['MY ROLE', 'Solo: design, engineering and deployment'], ['PLATFORM', 'Web + native Android'], ['STATUS', 'Live in production'], ['STACK', 'React, Node, MongoDB, Socket.IO, WebRTC, MapLibre']],
   glance: [['1 km', 'matching corridor around pickup and drop'], ['0', 'phone numbers shared between riders'], ['2', 'apps live: web and Android']],
   problem: ['Every evening, people from the same office park travel the same way home. Alone, in separate cabs and autos. It costs a lot, it clogs the roads, and the obvious fix, pooling, rarely happens.', 'There\'s a second, quieter problem. You work next to hundreds of professionals, yet you never meet them. LinkedIn connects you with the whole world, but not with the people in your own office park.', 'It was my own commute, so I started by asking why people who go the same way still don\'t ride together:'],
   pains: ['<b>Trust.</b> Getting into a car with a stranger feels unsafe.', '<b>Privacy.</b> Nobody wants to hand their number to someone they just met.', '<b>Matching.</b> Routes almost never match exactly, so pooling apps say "no rides found".', '<b>Money.</b> Comparing Uber, Rapido and Ola, then splitting the fare, is a hassle every single day.', '<b>Networking.</b> There\'s no easy way to meet professionals who work near you or in your office.'],
@@ -601,7 +601,7 @@ saath: {
   kicker: 'Personal product · native app', title: 'Saath for Android',
   line: 'Taking Saath from a web-view wrapper to a fully native React Native app.',
   links: [['Download APK', 'https://github.com/PriyamUttam-Dev/saath/releases']],
-  meta: [['MY ROLE', 'Solo: product and engineering'], ['PLATFORM', 'Android 7+ (arm64, armv7)'], ['STATUS', 'Live, via GitHub Releases'], ['STACK', 'React Native, Expo, Expo Router, TanStack Query, FCM']],
+  meta: [['MY ROLE', 'Solo: engineering and releases'], ['PLATFORM', 'Android 7+ (arm64, armv7)'], ['STATUS', 'Live, via GitHub Releases'], ['STACK', 'React Native, Expo, Expo Router, TanStack Query, FCM']],
   glance: [['5 min', 'ride reminder before departure'], ['1', 'command to ship a signed release'], ['0', 'backend changes: same live API']],
   problem: ['The first Android version was a Capacitor web-view. Quick to ship, but it felt like a website in a box. Notifications didn\'t arrive when the app was closed, and maps and live location felt sluggish.', 'For a commute app, a missed notification means a missed ride.'],
   users: ['Riders and drivers on the move, checking their phone on the way to the pickup point.'],
@@ -621,7 +621,7 @@ saath: {
 'review-desk': {
   kicker: 'Adda247 · internal GenAI tool', title: 'AI Review Desk',
   line: 'A desktop app that scores coding submissions and technical assessments with LLMs.',
-  meta: [['MY ROLE', 'Scoped, built and rolled out'], ['USERS', 'Reviewers and the evaluation team'], ['PLATFORM', 'Electron desktop app'], ['STACK', 'Electron, LLM APIs, rubric-based prompts']],
+  meta: [['MY ROLE', 'Built and shipped to production'], ['USERS', 'Reviewers and the evaluation team'], ['PLATFORM', 'Electron desktop app'], ['STACK', 'Electron, LLM APIs, rubric-based prompts']],
   glance: [['~80%', 'less review time'], ['1', 'rubric every submission is scored against']],
   problem: ['Reviewing coding submissions and assessments by hand was slow, and two reviewers could give the same answer different scores. As volume grew, so did the backlog.'],
   users: ['Reviewers who evaluate coding submissions and technical assessments every day.', 'The teams waiting on those results.'],
@@ -641,7 +641,7 @@ saath: {
 sandesh: {
   kicker: 'Adda247 · GenAI platform', title: 'Sandesh.AI',
   line: 'Marketing copy and banner creatives, generated end to end.',
-  meta: [['MY ROLE', 'Scoped, built and rolled out'], ['USERS', 'Marketing team'], ['STACK', 'GenAI pipelines, React, Node']],
+  meta: [['MY ROLE', 'Built and shipped to production'], ['USERS', 'Marketing team'], ['STACK', 'GenAI pipelines, React, Node']],
   glance: [['₹50L+', 'saved every year'], ['1 flow', 'from copy to finished creatives']],
   problem: ['Every campaign needed fresh copy and banner creatives, made by hand. It was slow, expensive and mostly the same kind of work, over and over.'],
   users: ['A marketing team running many campaigns at once.'],
@@ -660,7 +660,7 @@ sandesh: {
 scriptiq: {
   kicker: 'Adda247 · built for Learnr', title: 'ScriptIQ',
   line: 'Full scripts for short-form educational videos, written end to end.',
-  meta: [['MY ROLE', 'Scoped, built and rolled out'], ['USERS', 'Learnr content creators'], ['STACK', 'Gemini, OpenRouter, prompt pipelines']],
+  meta: [['MY ROLE', 'Built and shipped to production'], ['USERS', 'Learnr content creators'], ['STACK', 'Gemini, OpenRouter, prompt pipelines']],
   glance: [['₹60L+', 'saved every year']],
   problem: ['Short educational videos need a lot of scripts. Writing each one by hand takes time away from the people who should be making the videos.'],
   users: ['Creators making short-form educational videos for Learnr.'],
@@ -674,7 +674,7 @@ scriptiq: {
   built: ['Multi-step script pipeline', 'Model routing across Gemini and OpenRouter', 'Structured, consistent script output'],
   results: ['₹60L+ saved every year.'],
   next: ['Link scripts to video performance, to learn which structures work best.'],
-  lesson: 'For a GenAI product, the real roadmap is prompts, evals and cost. The UI is the easy part.',
+  lesson: 'For a GenAI system, the hard engineering is prompts, evals and cost. The UI is the easy part.',
 },
 'website-builder': {
   kicker: 'Side build', title: 'AI Website Builder',
